@@ -1,0 +1,17 @@
+{
+  "updated": "2026-12-11 07:53",
+  "docs": [
+    {
+      "id": "study",
+      "file": "data/study.bin",
+      "size": 1130365,
+      "sourceDate": "2026-12-02"
+    },
+    {
+      "id": "intro",
+      "file": "data/intro.bin",
+      "size": 63544,
+      "sourceDate": "2026-11-29"
+    }
+  ]
+}
